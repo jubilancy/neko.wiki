@@ -1,48 +1,48 @@
-running log of credits to media
-https://res.cloudinary.com/ccafe/image/upload/t_art-opt/sadboisbadge
-https://11ty.dev/
-https://32bit.cafe/
-https://buymeacoffee.com/rknightuk
-https://cdn.masto.host/indiewebsocial/media_attachments/files/116/098/427/998/412/388/original/e0bdc076f3af4cbb.png
-https://echofeed.app/@robb
-https://en.wikipedia.org/wiki/ISO_8601
-https://hillhouse.neocities.org/cliques/library
-https://home.omg.lol/referred-by/robb
-https://ko-fi.com/s/4662b19f61
-https://matti.omg.lol/
-https://relay.fm/
-https://rknight.me/assets/img/buttons/32bitcafe.png
-https://rknight.me/assets/img/buttons/88x31.gif
-https://rknight.me/assets/img/buttons/built-with-eleventy.gif
-https://rknight.me/assets/img/buttons/buymeacoffee.svg
-https://rknight.me/assets/img/buttons/css.gif
-https://rknight.me/assets/img/buttons/echofeed-alt.gif
-https://rknight.me/assets/img/buttons/human.svg
-https://rknight.me/assets/img/buttons/inbox-me-daddy.gif
-https://rknight.me/assets/img/buttons/iso8601.jpg
-https://rknight.me/assets/img/buttons/little-pixel-library.png
-https://rknight.me/assets/img/buttons/mastodon.gif
-https://rknight.me/assets/img/buttons/omglol.svg
-https://rknight.me/assets/img/buttons/people_pledge.svg
-https://rknight.me/assets/img/buttons/php.gif
-https://rknight.me/assets/img/buttons/pizza.svg
-https://rknight.me/assets/img/buttons/relay-fm.gif
-https://rknight.me/assets/img/buttons/robbknight.gif
-https://rknight.me/assets/img/buttons/stjudedomain.png
-https://rknight.me/assets/img/buttons/upallnight.gif
-https://rknight.me/assets/img/buttons/urltown2.png
-https://rknight.me/assets/img/buttons/valid-atom.png
-https://rknight.me/assets/img/buttons/valid-html5.gif
-https://rknight.me/assets/img/buttons/valid-json.png
-https://rknight.me/assets/img/buttons/valid-rss.png
-https://rknight.me/blog/tags/recipes
-https://rknight.me/subscribe/posts/atom.xml
-https://rknight.me/subscribe/posts/feed.json
-https://rknight.me/subscribe/posts/rss.xml
-https://social.lol/@robb
-https://tiltify.com/@marlies/domain-name-relief-2024
-https://url.town/@robb
-https://omg.lol/
-https://url.town/
-
-https://pixelsafari.neocities.org/misc/userbox/
+# running log of credits to media
+* https://res.cloudinary.com/ccafe/image/upload/t_art-opt/sadboisbadge
+* https://11ty.dev/
+* https://32bit.cafe/
+* https://buymeacoffee.com/rknightuk
+* https://cdn.masto.host/indiewebsocial/media_attachments/files/116/098/427/998/412/388/original/e0bdc076f3af4cbb.png
+* https://echofeed.app/@robb
+* https://en.wikipedia.org/wiki/ISO_8601
+* https://hillhouse.neocities.org/cliques/library
+* https://home.omg.lol/referred-by/robb
+* https://ko-fi.com/s/4662b19f61
+* https://matti.omg.lol/
+* https://relay.fm/
+* https://rknight.me/assets/img/buttons/32bitcafe.png
+* https://rknight.me/assets/img/buttons/88x31.gif
+* https://rknight.me/assets/img/buttons/built-with-eleventy.gif
+* https://rknight.me/assets/img/buttons/buymeacoffee.svg
+* https://rknight.me/assets/img/buttons/css.gif
+* https://rknight.me/assets/img/buttons/echofeed-alt.gif
+* https://rknight.me/assets/img/buttons/human.svg
+* https://rknight.me/assets/img/buttons/inbox-me-daddy.gif
+* https://rknight.me/assets/img/buttons/iso8601.jpg
+* https://rknight.me/assets/img/buttons/little-pixel-library.png
+* https://rknight.me/assets/img/buttons/mastodon.gif
+* https://rknight.me/assets/img/buttons/omglol.svg
+* https://rknight.me/assets/img/buttons/people_pledge.svg
+* https://rknight.me/assets/img/buttons/php.gif
+* https://rknight.me/assets/img/buttons/pizza.svg
+* https://rknight.me/assets/img/buttons/relay-fm.gif
+* https://rknight.me/assets/img/buttons/robbknight.gif
+* https://rknight.me/assets/img/buttons/stjudedomain.png
+* https://rknight.me/assets/img/buttons/upallnight.gif
+* https://rknight.me/assets/img/buttons/urltown2.png
+* https://rknight.me/assets/img/buttons/valid-atom.png
+* https://rknight.me/assets/img/buttons/valid-html5.gif
+* https://rknight.me/assets/img/buttons/valid-json.png
+* https://rknight.me/assets/img/buttons/valid-rss.png
+* https://rknight.me/blog/tags/recipes
+* https://rknight.me/subscribe/posts/atom.xml
+* https://rknight.me/subscribe/posts/feed.json
+* https://rknight.me/subscribe/posts/rss.xml
+* https://social.lol/@robb
+* https://tiltify.com/@marlies/domain-name-relief-2024
+* https://url.town/@robb
+* https://omg.lol/
+* https://url.town/
+* https://ribo.zone/
+* https://pixelsafari.neocities.org/misc/userbox/
